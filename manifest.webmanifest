@@ -1,0 +1,25 @@
+{
+ "name": "硬件工程师 · 成长手册",
+ "short_name": "硬件成长",
+ "description": "硬件工程师自学手册：37 课 185 页由浅入深、28 张交互原理图、318 道测验带错题本、40 个元器件百科、12 个工程计算器",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#05070c",
+ "theme_color": "#05070c",
+ "lang": "zh-CN",
+ "icons": [
+  {
+   "src": "icon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
